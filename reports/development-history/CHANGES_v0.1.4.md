@@ -1,0 +1,5 @@
+# v0.1.4
+- Default XYZCT montage uses one same-XY additive RGB channel composite per Z/T tile, rather than separate C thumbnails. Per-C fixed display LUT across selected T/Z; explicit mapping, native independent 8-bit channel PNGs, individual native composite, SHA hashes; legacy separate C mode retained.
+- stack_adaptive.py prepares one approved page: same-page masks and independent intra-tile square requests, map only to the precise originating T/Z and XY, retain native channels and composite crops with halo. Up to three requested frames, one refinement level, no automatic API calls; ambiguous or crossing frames stop. Merge per-plane only, preserves unselected regions. No 3D / time tracking.
+- Independent provisional masks and unresolved pixels; ROI converter can explicitly select one plane and rejects any unresolved pixels. Actual Fiji GUI not tested.
+- Previous XY adaptive and legacy classical paths unchanged except version string/documentation. Added synthetic TZCYX composite/geometry checks and public BBBC006 true-Z offline routing replay. No model calls or biological accuracy claims.

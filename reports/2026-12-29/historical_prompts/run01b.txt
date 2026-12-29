@@ -1,0 +1,5 @@
+One pixel-aligned 2D instance label mask. Experimental target: Draft one whole-cell instance per plausible cell, not only the nucleus. Respect visible evidence and flag uncertain contours for human review.
+Image 1 is the primary target on a 512 square; real XY 512x512 begins at x=0, y=0. Keep all padding black.
+First input (separate grayscale channel): DNA.
+Do not invent unsupported instances or assume physical scale. Keep exact XY alignment. Output only solid distinct instance colors on black; separate touching instances. Use red, orange, yellow, lime, green, teal, cyan or blue. Do not use pink, purple, lavender or near-magenta for instances; no text, overlay or confidence colors.
+Return a complete best-effort mask. Only if native XY detail could resolve undersampling, add up to THREE disjoint closed hollow axis-aligned #FF00FF zoom squares inside the real image (and entirely within a single tile). Zero if adequate. Sides about 8–45% of canvas when feasible; stroke about 0.5%. Never request zoom solely because of missing evidence or depth overlap.

@@ -1,0 +1,14 @@
+﻿study,method,reference_type,n_fields_scored,n_fields_attempted,fields_scored,macro_F1_50_pct,macro_Dice_pct,pooled_F1_50_pct
+01_GPT_baseline,fixed expansion 5px,outline_derived_provisional,3,3,03998|09340|15964,45.315562122453635,66.47030724820267,42.093784078516904
+01_GPT_baseline,GPT-6.1 Terra,outline_derived_provisional,3,3,03998|09340|15964,41.17542478157741,74.17110820181652,38.34080717488789
+01_GPT_baseline,GPT-6.2 Astra,outline_derived_provisional,3,3,03998|09340|15964,54.28468623217818,82.2059350075019,50.717703349282296
+02_NB_initial,Antigravity image t25,outline_derived_provisional,2,3,03998|15964,71.65778939358852,87.03813370484403,68.05293005671078
+03_biocontext_wrong_scale,biocontext t25,outline_derived_provisional,3,3,03998|09340|15964,60.78459665794361,78.68896784035768,60.75949367088607
+04_biocontext_relative,biocontext relative t25,outline_derived_provisional,3,3,03998|09340|15964,66.33544812795996,79.85082462935982,64.04907975460122
+05_hybrid,old prompt hybrid,outline_derived_provisional,1,1,03998,39.57219251336899,63.76046348388178,39.57219251336898
+06_hybrid_relative,relative prompt hybrid,outline_derived_provisional,1,1,03998,57.2972972972973,73.31001122101631,57.2972972972973
+08_adaptive,v0.1.3 adaptive,outline_derived_provisional,1,1,03998,72.51461988304094,82.86000817145192,72.51461988304094
+07_paired_crop,A independently generated full,outline_derived_provisional,1,1,03998,82.84023668639054,88.21426469722827,82.84023668639053
+11_3DMMS,"membrane, Z-context",curated_integer_GT,3,3,field_A|field_B|field_C,76.8560377737593,90.9718601249191,78.37837837837837
+12_DNA_vs_actin,DNA,outline_derived_provisional,2,2,00736|16819,79.49656243069415,87.79137260378565,81.45454545454545
+12_DNA_vs_actin,DNA+actin,outline_derived_provisional,2,2,16819|00736,78.38553438811753,97.12400383001079,79.06976744186046

@@ -1,0 +1,87 @@
+{
+  "coordinate_scope": "projected XY only; no physical Z",
+  "label_png": "projection_labels_rgb.png (696x520, lossless RGB, unique color per label, black background)",
+  "label_count": 75,
+  "foreground_fraction_native": 0.4197,
+  "foreground_percent": 41.97,
+  "unresolved_pixels": 0,
+  "disconnected_labels": 0,
+  "label_area_px_percentiles_min_p25_median_p75_max": [
+    137,
+    1479,
+    1863,
+    2460,
+    4525
+  ],
+  "labels_under_1500px": 20,
+  "labels_without_a_substantial_nucleus": 18,
+  "dna_otsu_threshold": 73,
+  "nuclei_ge30px": 54,
+  "nuclei_split_across_2plus_labels_each_ge15pct": 11,
+  "roi_zip": "projection_xy_rois.zip (roi_export.py --kind adaptive --projection-xy; 75 ROI masks verified by converter; ROI names carry z0000_t0000)",
+  "comparison_with_v014_diagnostic_per_plane": {
+    "z0004": {
+      "v014_labels": 63,
+      "v014_fg": 0.5872,
+      "fg_iou": 0.7104,
+      "new_fg_inside_v014": 0.9965,
+      "v014_fg_inside_new": 0.7122
+    },
+    "z0008": {
+      "v014_labels": 75,
+      "v014_fg": 0.5866,
+      "fg_iou": 0.7114,
+      "new_fg_inside_v014": 0.9967,
+      "v014_fg_inside_new": 0.7131
+    },
+    "z0012": {
+      "v014_labels": 68,
+      "v014_fg": 0.5866,
+      "fg_iou": 0.7109,
+      "new_fg_inside_v014": 0.9963,
+      "v014_fg_inside_new": 0.7127
+    },
+    "z0014": {
+      "v014_labels": 67,
+      "v014_fg": 0.5834,
+      "fg_iou": 0.7157,
+      "new_fg_inside_v014": 0.997,
+      "v014_fg_inside_new": 0.7172
+    },
+    "z0016": {
+      "v014_labels": 77,
+      "v014_fg": 0.5843,
+      "fg_iou": 0.7151,
+      "new_fg_inside_v014": 0.9974,
+      "v014_fg_inside_new": 0.7164
+    },
+    "z0018": {
+      "v014_labels": 75,
+      "v014_fg": 0.5825,
+      "fg_iou": 0.7151,
+      "new_fg_inside_v014": 0.9956,
+      "v014_fg_inside_new": 0.7173
+    },
+    "z0020": {
+      "v014_labels": 81,
+      "v014_fg": 0.5858,
+      "fg_iou": 0.7137,
+      "new_fg_inside_v014": 0.9978,
+      "v014_fg_inside_new": 0.7148
+    },
+    "z0024": {
+      "v014_labels": 70,
+      "v014_fg": 0.5865,
+      "fg_iou": 0.7118,
+      "new_fg_inside_v014": 0.997,
+      "v014_fg_inside_new": 0.7134
+    },
+    "z0028": {
+      "v014_labels": 75,
+      "v014_fg": 0.5852,
+      "fg_iou": 0.7128,
+      "new_fg_inside_v014": 0.9965,
+      "v014_fg_inside_new": 0.7146
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "case": "R08",
+  "metric": "posthoc binary foreground Dice vs thresholded hidden F-actin; not whole-cell or instance ground truth",
+  "reported_Dice_range": [
+    0.922,
+    0.934
+  ],
+  "evidence": "reported threshold-sensitivity range; not a cell-level accuracy score"
+}

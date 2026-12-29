@@ -1,0 +1,101 @@
+[
+  {
+    "gt_count": 88,
+    "pred_count": 103,
+    "tp50": 58,
+    "f1_50": 0.6073298429319371,
+    "foreground_dice": 0.7263074729255791,
+    "mean_matched_iou_per_gt": 0.5824949279594048,
+    "field": 1,
+    "source_id": "03998",
+    "method": "fixed expansion 5px"
+  },
+  {
+    "gt_count": 88,
+    "pred_count": 95,
+    "tp50": 56,
+    "f1_50": 0.6120218579234973,
+    "foreground_dice": 0.8250229671371011,
+    "mean_matched_iou_per_gt": 0.5896654116662539,
+    "field": 1,
+    "source_id": "03998",
+    "method": "GPT-6.1 Terra"
+  },
+  {
+    "gt_count": 88,
+    "pred_count": 83,
+    "tp50": 69,
+    "f1_50": 0.8070175438596491,
+    "foreground_dice": 0.9176190548850268,
+    "mean_matched_iou_per_gt": 0.6612945173029555,
+    "field": 1,
+    "source_id": "03998",
+    "method": "GPT-6.2 Astra"
+  },
+  {
+    "gt_count": 133,
+    "pred_count": 163,
+    "tp50": 59,
+    "f1_50": 0.39864864864864863,
+    "foreground_dice": 0.6457399103139013,
+    "mean_matched_iou_per_gt": 0.4779224289039025,
+    "field": 2,
+    "source_id": "09340",
+    "method": "fixed expansion 5px"
+  },
+  {
+    "gt_count": 133,
+    "pred_count": 157,
+    "tp50": 35,
+    "f1_50": 0.2413793103448276,
+    "foreground_dice": 0.6510494528493691,
+    "mean_matched_iou_per_gt": 0.35538139059007545,
+    "field": 2,
+    "source_id": "09340",
+    "method": "GPT-6.1 Terra"
+  },
+  {
+    "gt_count": 133,
+    "pred_count": 143,
+    "tp50": 41,
+    "f1_50": 0.2971014492753623,
+    "foreground_dice": 0.7177037951680917,
+    "mean_matched_iou_per_gt": 0.38691320056108536,
+    "field": 2,
+    "source_id": "09340",
+    "method": "GPT-6.2 Astra"
+  },
+  {
+    "gt_count": 181,
+    "pred_count": 249,
+    "tp50": 76,
+    "f1_50": 0.35348837209302325,
+    "foreground_dice": 0.6220618342065998,
+    "mean_matched_iou_per_gt": 0.4231463560543563,
+    "field": 3,
+    "source_id": "15964",
+    "method": "fixed expansion 5px"
+  },
+  {
+    "gt_count": 181,
+    "pred_count": 238,
+    "tp50": 80,
+    "f1_50": 0.3818615751789976,
+    "foreground_dice": 0.7490608260680256,
+    "mean_matched_iou_per_gt": 0.45785089435546034,
+    "field": 3,
+    "source_id": "15964",
+    "method": "GPT-6.1 Terra"
+  },
+  {
+    "gt_count": 181,
+    "pred_count": 208,
+    "tp50": 102,
+    "f1_50": 0.5244215938303342,
+    "foreground_dice": 0.8308552001719388,
+    "mean_matched_iou_per_gt": 0.48341722720893837,
+    "field": 3,
+    "source_id": "15964",
+    "method": "GPT-6.2 Astra"
+  }
+]

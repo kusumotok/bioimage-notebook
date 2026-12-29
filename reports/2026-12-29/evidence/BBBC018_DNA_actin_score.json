@@ -1,0 +1,95 @@
+{
+  "cases": {
+    "R01": {
+      "field": "00736",
+      "condition": "DNA",
+      "format": "JPEG",
+      "raster": [
+        1024,
+        1024
+      ],
+      "status": "ok",
+      "ref_cells": 88,
+      "pred_cells": 79,
+      "tp": 74,
+      "fp": 5,
+      "fn": 14,
+      "fg_dice": 0.8929385460307813,
+      "fg_iou": 0.8065844428322124,
+      "instance_F1_at_IoU50": 0.8862275449101796
+    },
+    "R02": {
+      "field": "16819",
+      "condition": "DNA+actin",
+      "format": "JPEG",
+      "raster": [
+        1024,
+        1024
+      ],
+      "status": "ok",
+      "ref_cells": 53,
+      "pred_cells": 42,
+      "tp": 36,
+      "fp": 6,
+      "fn": 17,
+      "fg_dice": 0.9730910856634161,
+      "fg_iou": 0.9475924028686263,
+      "instance_F1_at_IoU50": 0.7578947368421053
+    },
+    "R03": {
+      "field": "00736",
+      "condition": "DNA+actin",
+      "format": "JPEG",
+      "raster": [
+        1024,
+        1024
+      ],
+      "status": "ok",
+      "ref_cells": 88,
+      "pred_cells": 75,
+      "tp": 66,
+      "fp": 9,
+      "fn": 22,
+      "fg_dice": 0.9693889909367999,
+      "fg_iou": 0.9405963864270676,
+      "instance_F1_at_IoU50": 0.8098159509202454
+    },
+    "R04": {
+      "field": "16819",
+      "condition": "DNA",
+      "format": "JPEG",
+      "raster": [
+        1024,
+        1024
+      ],
+      "status": "ok",
+      "ref_cells": 53,
+      "pred_cells": 55,
+      "tp": 38,
+      "fp": 17,
+      "fn": 15,
+      "fg_dice": 0.8628889060449316,
+      "fg_iou": 0.7588430986489239,
+      "instance_F1_at_IoU50": 0.7037037037037037
+    }
+  },
+  "paired_delta_DNA_plus_actin_minus_DNA": {
+    "00736": {
+      "instance_F1_at_IoU50": -0.07641159398993425,
+      "fg_dice": 0.0764504449060186,
+      "fg_iou": 0.13401194359485513
+    },
+    "16819": {
+      "instance_F1_at_IoU50": 0.05419103313840157,
+      "fg_dice": 0.11020217961848444,
+      "fg_iou": 0.18874930421970249
+    }
+  },
+  "complete_pairs": 2,
+  "requested_pairs": 2,
+  "equal_field_mean_delta_when_complete": {
+    "instance_F1_at_IoU50": -0.011110280425766339,
+    "fg_dice": 0.09332631226225152,
+    "fg_iou": 0.1613806239072788
+  }
+}

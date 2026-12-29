@@ -1,0 +1,10 @@
+Agy Z/T composite NB-first task (v0.1.4)
+Read manifest.json and PROMPT_FULL.txt. Show selected Z/T planes, channel names, RGB display mapping, and overview.png. Confirm this one built-in generate_image call sending overview.png only (square, 1:1). Do not use paid API, web search, ground truth, other source planes, or repeated calls. Save original returned bytes, record actual/unknown model and count. Then run:
+python stack_adaptive.py scan . raw.png
+(use exact file path even JPEG).
+Show full/route_preview.png, full/plan.json (all proposed IDs, mapped T/Z and native XY), and stop. If no requested frames, no additional call. If review_required, stop; never invent missing or invalid coordinates. If user explicitly approves proposed IDs, e.g. r01 r02:
+python stack_adaptive.py select . --approve r01 r02
+For each selected ID once only, send selected/<id>/composite.png and PROMPT_CROP.txt to the same generator; full montage and individual scalar crops are local inspection only unless explicitly approved. Record original bytes separately. Run:
+python stack_adaptive.py decode-crop . r01 raw_r01.jpg
+python stack_adaptive.py merge .
+No additional calls for checking/merge. Show separate per-plane candidate overlay and unresolved frame pixels; do not combine Z/T into a single XY ROI or measure. No automatic ROI Manager actions. Each page separately approved; do not automatically generate subsequent pages.

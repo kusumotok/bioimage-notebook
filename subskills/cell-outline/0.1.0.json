@@ -1,0 +1,14 @@
+{
+  "id": "cell-outline",
+  "version": "0.1.0",
+  "status": "seed",
+  "target": "Draft one whole-cell instance per plausible cell, not only the nucleus. Respect visible evidence and flag uncertain contours for human review.",
+  "cues": [{
+    "id": "unstained-cytoplasm",
+    "status": "provisional",
+    "text": "Use relative nuclear size, spacing between neighboring nuclei, and nuclear morphology to infer the extent of each entire cell including its unstained perinuclear cytoplasm.",
+    "applies_when": "Nuclear features are visible; the experiment explicitly seeks whole-cell XY drafts despite absent cytoplasmic staining.",
+    "exclude_when": "Target is the nucleus itself; reliable membrane/cytoplasm signal should take priority; crowded, multinucleate, overlapping or poorly resolved cases cannot be resolved by the heuristic alone.",
+    "evidence": "evidence.md"
+  }]
+}

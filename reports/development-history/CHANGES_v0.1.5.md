@@ -1,0 +1,6 @@
+# v0.1.5
+- Default for aligned Z stacks: one T, selected Z maximum per channel, fixed per-channel display LUT, then additive composite. Separate projection target and Z montage context, with same FOV and depth interpretation explicitly specified. Output one mask only. Selected per-plane source hashes; no physical Z or temporal projection.
+- Native XY zoom crops preserve exact corresponding projected channel and selected reference-Z source pixels, matching reference montage. Full and crop prompts explicitly distinguish target and context, concrete safe-hue palette, reserved magenta squares only. Ambiguous collision stops; substantial colored padding triggers layout hold. Supports up to 3 disjoint regions in one level.
+- Agy built-in multiple ImagePaths proposed; no live invocation or provider assumption. Single-image fallback only after approval, no side-by-side concatenation. No paid API or network model call from local code.
+- Prior single-XY, independent plane montage, classical/legacy routes retained. Projected ROI export requires --projection-xy and forbids assignment to physical Z, T, or C.
+- Actual public BBBC006 nine-Z same-FOV source display planes and reproducible demo, two precomputed input previews; no new NB generated mask. Prior failure diagnostics documented in [TESTED.md](TESTED.md).

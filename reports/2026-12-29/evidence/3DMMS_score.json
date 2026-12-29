@@ -1,0 +1,45 @@
+{
+  "per_plane": [
+    {
+      "case": "field_A",
+      "ref_cells": 13,
+      "pred_cells": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 5,
+      "fg_dice": 0.9235739112655899,
+      "fg_iou": 0.8580003039051816,
+      "instance_F1_at_IoU50": 0.7619047619047619,
+      "colored_padding_fraction": 0.0
+    },
+    {
+      "case": "field_B",
+      "ref_cells": 24,
+      "pred_cells": 24,
+      "tp": 17,
+      "fp": 7,
+      "fn": 7,
+      "fg_dice": 0.9089857945160225,
+      "fg_iou": 0.8331566994700984,
+      "instance_F1_at_IoU50": 0.7083333333333334,
+      "colored_padding_fraction": 0.0
+    },
+    {
+      "case": "field_C",
+      "ref_cells": 39,
+      "pred_cells": 40,
+      "tp": 33,
+      "fp": 7,
+      "fn": 6,
+      "fg_dice": 0.896596097965961,
+      "fg_iou": 0.8125728904104436,
+      "instance_F1_at_IoU50": 0.8354430379746836,
+      "colored_padding_fraction": 0.0
+    }
+  ],
+  "equal_plane_macro": {
+    "fg_dice": 0.9097186012491911,
+    "fg_iou": 0.8345766312619078,
+    "instance_F1_at_IoU50": 0.768560377737593
+  }
+}

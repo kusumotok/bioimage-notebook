@@ -1,0 +1,30 @@
+﻿study,field,method,scope,reference_type,status,source,n_ref,n_pred,TP,FP,FN,F1_50_pct,Dice_pct,mean_matched_IoU_per_ref,fg_area_ratio,fg_IoU_pct,condition_id
+01_GPT_baseline,03998,fixed expansion 5px,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,88,103,58,45,30,60.73298429319372,72.63074729255791,0.5824949279594048,,,
+01_GPT_baseline,03998,GPT-6.1 Terra,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,88,95,56,39,32,61.20218579234973,82.50229671371011,0.5896654116662539,,,
+01_GPT_baseline,03998,GPT-6.2 Astra,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,88,83,69,14,19,80.7017543859649,91.76190548850268,0.6612945173029555,,,
+01_GPT_baseline,09340,fixed expansion 5px,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,133,163,59,104,74,39.86486486486486,64.57399103139014,0.4779224289039025,,,
+01_GPT_baseline,09340,GPT-6.1 Terra,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,133,157,35,122,98,24.137931034482758,65.10494528493692,0.35538139059007545,,,
+01_GPT_baseline,09340,GPT-6.2 Astra,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,133,143,41,102,92,29.71014492753623,71.77037951680917,0.38691320056108536,,,
+01_GPT_baseline,15964,fixed expansion 5px,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,181,249,76,173,105,35.348837209302324,62.206183420659976,0.4231463560543563,,,
+01_GPT_baseline,15964,GPT-6.1 Terra,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,181,238,80,158,101,38.18615751789976,74.90608260680256,0.45785089435546034,,,
+01_GPT_baseline,15964,GPT-6.2 Astra,full field,outline_derived_provisional,ok,BBBC018_GPT_pilot.zip,181,208,102,106,79,52.44215938303341,83.08552001719389,0.48341722720893837,,,
+02_NB_initial,03998,Antigravity image t25,full field,outline_derived_provisional,ok,BBBC018_Antigravity_scoring.zip,88,79,68,11,20,81.437125748503,88.54940413780882,0.6230939519391945,,,
+02_NB_initial,15964,Antigravity image t25,full field,outline_derived_provisional,ok,BBBC018_Antigravity_scoring.zip,181,181,112,69,69,61.87845303867403,85.52686327187922,0.5359424081800062,,,
+03_biocontext_wrong_scale,03998,biocontext t25,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,88,82,53,29,35,62.35294117647059,76.70675300647548,0.5073705668379674,1.5020059251944204,,
+03_biocontext_wrong_scale,09340,biocontext t25,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,133,134,77,57,56,57.67790262172284,73.85605628268578,0.479226543207982,1.2471723499978977,,
+03_biocontext_wrong_scale,15964,biocontext t25,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,181,172,110,62,71,62.3229461756374,85.50409423191176,0.5103555383646009,1.2182303663721479,,
+04_biocontext_relative,03998,biocontext relative t25,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,88,87,70,17,18,80.0,83.61634267590827,0.6740987839895607,0.7319775336378225,,
+04_biocontext_relative,09340,biocontext relative t25,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,133,146,81,65,52,58.06451612903226,71.65956429965351,0.5214437807267547,1.1115082201572553,,
+04_biocontext_relative,15964,biocontext relative t25,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,181,180,110,70,71,60.94182825484764,84.27656691251771,0.5204307524790741,1.2156748146365501,,
+02_NB_initial,09340,Antigravity image t25,full field,outline_derived_provisional,HTTP503_no_image,BBBC018_Antigravity_scoring.zip,,,,,,,,,,,
+05_hybrid,03998,old prompt hybrid,full field,outline_derived_provisional,ok,NB3_results_hybrid_field1.zip,88,99,37,62,51,39.57219251336899,63.76046348388178,,0.4728274287125046,46.8002645299211,
+06_hybrid_relative,03998,relative prompt hybrid,full field,outline_derived_provisional,ok,NB3_results_hybrid_field1_noscale_prompt.zip,88,97,53,44,35,57.2972972972973,73.31001122101631,,0.6363874830267868,57.86567030873203,
+08_adaptive,03998,v0.1.3 adaptive,full field,outline_derived_provisional,ok,NB3_results_adaptive_v013_field1.zip,88,83,62,21,26,72.51461988304094,82.86000817145192,,1.0771355388223676,70.73588351681802,
+07_paired_crop,03998,A independently generated full,full field,outline_derived_provisional,ok,NB3_paired_full_vs_crop_results.zip,88,81,70,11,18,82.84023668639054,88.21426469722827,,1.097642266386866,78.91370438124318,
+11_3DMMS,field_A,"membrane, Z-context","plane z67, same embryo",curated_integer_GT,ok,celegans_blind_results.zip + 3DMMS_evaluator.zip,13,8,8,0,5,76.19047619047619,92.35739112655898,,,85.80003039051816,
+11_3DMMS,field_B,"membrane, Z-context","plane z67, same embryo",curated_integer_GT,ok,celegans_blind_results.zip + 3DMMS_evaluator.zip,24,24,17,7,7,70.83333333333334,90.89857945160225,,,83.31566994700984,
+11_3DMMS,field_C,"membrane, Z-context","plane z67, same embryo",curated_integer_GT,ok,celegans_blind_results.zip + 3DMMS_evaluator.zip,39,40,33,7,6,83.54430379746836,89.6596097965961,,,81.25728904104436,
+12_DNA_vs_actin,00736,DNA,full field,outline_derived_provisional,ok,outputs.zip + HT29_paired_DNA_actin_EVALUATOR_ONLY_v1.zip,88,79,74,5,14,88.62275449101796,89.29385460307813,,,80.65844428322124,R01
+12_DNA_vs_actin,16819,DNA+actin,full field,outline_derived_provisional,ok,outputs.zip + HT29_paired_DNA_actin_EVALUATOR_ONLY_v1.zip,53,42,36,6,17,75.78947368421053,97.3091085663416,,,94.75924028686264,R02
+12_DNA_vs_actin,00736,DNA+actin,full field,outline_derived_provisional,ok,outputs.zip + HT29_paired_DNA_actin_EVALUATOR_ONLY_v1.zip,88,75,66,9,22,80.98159509202453,96.93889909367999,,,94.05963864270676,R03
+12_DNA_vs_actin,16819,DNA,full field,outline_derived_provisional,ok,outputs.zip + HT29_paired_DNA_actin_EVALUATOR_ONLY_v1.zip,53,55,38,17,15,70.37037037037037,86.28889060449316,,,75.88430986489239,R04

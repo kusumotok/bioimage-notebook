@@ -1,0 +1,161 @@
+{
+  "source": "BBBC006v1 well a02 site1 w1 Hoechst DNA, 16-bit TIFF. Nine sampled planes in a single acquisition field; different focal positions, not independent fields.",
+  "source_url": "https://bbbc.broadinstitute.org/BBBC006",
+  "license": "Public domain dedication on dataset page; Anne Carpenter. Cite BBBC006v1 Ljosa et al Nature Methods 2012.",
+  "native_montage_shape_yx": [
+    1600,
+    2128
+  ],
+  "montage_sha256": "9b9ab38f8edae8bbbacc37665557dbdd52b456d8536c8d1d2337e83ded010c6e",
+  "display_lut": {
+    "method": "z16 percentile 1,99.7 applied identically to all slices",
+    "lo": 119.0,
+    "hi": 1034.0
+  },
+  "tiles": [
+    {
+      "z_index": 4,
+      "z_relative_um": -24,
+      "tile_xyxy": [
+        0,
+        0,
+        696,
+        520
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z04_DNA.png",
+      "sha256": "d3a70841c5fb31b8099d7363825d74078c52f576e80fa6380e88f4ca123e1fb3"
+    },
+    {
+      "z_index": 8,
+      "z_relative_um": -16,
+      "tile_xyxy": [
+        716,
+        0,
+        1412,
+        520
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z08_DNA.png",
+      "sha256": "adc4abf74607813e079d7f8f43f5a23f38b3f17533dd2bb2dfde68bbbf842fda"
+    },
+    {
+      "z_index": 12,
+      "z_relative_um": -8,
+      "tile_xyxy": [
+        1432,
+        0,
+        2128,
+        520
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z12_DNA.png",
+      "sha256": "b8399b02f6d6a0589d372226f33f1b95037ef7793dac2c5338289c68f47146e7"
+    },
+    {
+      "z_index": 14,
+      "z_relative_um": -4,
+      "tile_xyxy": [
+        0,
+        540,
+        696,
+        1060
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z14_DNA.png",
+      "sha256": "72e087f29aa046b17b4a069bbd684f7963ca88c78c555f019d71a1a87b1eed46"
+    },
+    {
+      "z_index": 16,
+      "z_relative_um": 0,
+      "tile_xyxy": [
+        716,
+        540,
+        1412,
+        1060
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z16_DNA.png",
+      "sha256": "3abb1aa941ec19596577aa273daa9cd80f9ffbca486db47e2813be83ed3a9928"
+    },
+    {
+      "z_index": 18,
+      "z_relative_um": 4,
+      "tile_xyxy": [
+        1432,
+        540,
+        2128,
+        1060
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z18_DNA.png",
+      "sha256": "11fbc78dea74bfc390066019df342803316a5791116376b4394a37a322bbab88"
+    },
+    {
+      "z_index": 20,
+      "z_relative_um": 8,
+      "tile_xyxy": [
+        0,
+        1080,
+        696,
+        1600
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z20_DNA.png",
+      "sha256": "c5a1a7edf37b16c296b8076c345851d08099b14d643324a750a4f20d15e81ab8"
+    },
+    {
+      "z_index": 24,
+      "z_relative_um": 16,
+      "tile_xyxy": [
+        716,
+        1080,
+        1412,
+        1600
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z24_DNA.png",
+      "sha256": "4764cb004208b851ef5d0f4cebef34e0f58d1a71dba8b50dbfb2c6180dcdfabd"
+    },
+    {
+      "z_index": 28,
+      "z_relative_um": 24,
+      "tile_xyxy": [
+        1432,
+        1080,
+        2128,
+        1600
+      ],
+      "native_yx": [
+        520,
+        696
+      ],
+      "image": "planes/z28_DNA.png",
+      "sha256": "bae636b566990751995c4f995bf9cfd710126150f16a7efb308a74bdde330ef1"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "commit": "c45e394e868c718f5cf4a8932fd24b9d99a0b5c7",
+  "sources": [
+    {
+      "path": "Evaluation/RawImage/membt024.nii",
+      "url": "https://raw.githubusercontent.com/cao13jf/3DMMS_new/c45e394e868c718f5cf4a8932fd24b9d99a0b5c7/Evaluation/RawImage/membt024.nii",
+      "sha256": "edba016dd85d0b1267a70de25ba15f49e2733137c25b8bae18672907676cf966",
+      "git_blob_sha1": "1da31e3b520a052e10e265584f0c33bb7e502816",
+      "length": 15658252
+    },
+    {
+      "path": "Evaluation/RawImage/membt044.nii",
+      "url": "https://raw.githubusercontent.com/cao13jf/3DMMS_new/c45e394e868c718f5cf4a8932fd24b9d99a0b5c7/Evaluation/RawImage/membt044.nii",
+      "sha256": "8935286721a37bcbe3660c68386f982711b36a6fda278ae8957157fd6edd8041",
+      "git_blob_sha1": "113ae9171cea1401df2587ae1e2eecddf19f6964",
+      "length": 15658252
+    },
+    {
+      "path": "Evaluation/RawImage/membt074.nii",
+      "url": "https://raw.githubusercontent.com/cao13jf/3DMMS_new/c45e394e868c718f5cf4a8932fd24b9d99a0b5c7/Evaluation/RawImage/membt074.nii",
+      "sha256": "659c09f5ef8ca0fc5792faf69f2acffdb52202125b3569a5fb33397c111ea40a",
+      "git_blob_sha1": "efc067317b167289f762ed32f981682adda237bd",
+      "length": 15658252
+    },
+    {
+      "path": "Evaluation/GroundTruth/membt024sr.nii",
+      "url": "https://raw.githubusercontent.com/cao13jf/3DMMS_new/c45e394e868c718f5cf4a8932fd24b9d99a0b5c7/Evaluation/GroundTruth/membt024sr.nii",
+      "sha256": "58f13a07dbbbed1f46761522be162d72b83f79bbf05e041259d6300280ec228f",
+      "git_blob_sha1": "a66340b64c0cf2be95998c4541cc9c08614b0684",
+      "length": 15658252
+    },
+    {
+      "path": "Evaluation/GroundTruth/membt044sr.nii",
+      "url": "https://raw.githubusercontent.com/cao13jf/3DMMS_new/c45e394e868c718f5cf4a8932fd24b9d99a0b5c7/Evaluation/GroundTruth/membt044sr.nii",
+      "sha256": "6bcb7aa620b9dac01a6191c237fc4f810d12df9ba1f7e48c8e66f2a1dce5a2d1",
+      "git_blob_sha1": "1b707a6b99781a919cd48a6f94142c987aac5ea3",
+      "length": 15658252
+    },
+    {
+      "path": "Evaluation/GroundTruth/membt074sr.nii",
+      "url": "https://raw.githubusercontent.com/cao13jf/3DMMS_new/c45e394e868c718f5cf4a8932fd24b9d99a0b5c7/Evaluation/GroundTruth/membt074sr.nii",
+      "sha256": "e0aa85f55a658714beefb7663e23bac6956105a69f6f89441362ba27b2135a4d",
+      "git_blob_sha1": "73aa98515c86b70706359fbbac80a110bf9856b4",
+      "length": 15658252
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/cao13jf/3DMMS_new/c45e394e868c718f5cf4a8932fd24b9d99a0b5c7/LICENSE",
+      "sha256": "2fed8041fc1b35341534767d919266c56ce5e94f7d0b18faffcd80d4983e7195",
+      "git_blob_sha1": "c906cb64e6df7e8e1b7e8eb9b54e283ac9a035ef",
+      "length": 1110
+    },
+    {
+      "path": "Evaluation/ReadMe.md",
+      "url": "https://raw.githubusercontent.com/cao13jf/3DMMS_new/c45e394e868c718f5cf4a8932fd24b9d99a0b5c7/Evaluation/ReadMe.md",
+      "sha256": "d45dcd59aeaa9a4e1cdb77b4281b3557766f431c41ea65743f3999311579559c",
+      "git_blob_sha1": "d2cac8023d1d1812c87b4f1eea2bf339cdcbcd3b",
+      "length": 918
+    }
+  ]
+}

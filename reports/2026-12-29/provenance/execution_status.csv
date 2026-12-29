@@ -1,0 +1,8 @@
+﻿study,reference,design,successful_images,generation_calls,HTTP503,note
+3DMMS,integer labels,"GT / 3 slices, same embryo",3,8,5,1024 JPEG; success backend not reported
+BBBC006 2×2×2,proxy only,1 field ×8 conditions,8,12,4,1024 JPEG; success backend not reported
+BBBC018 DNA±actin,derived reference,2 fields ×2 conditions,4,4,0,1024 JPEG; no retry
+BBBC018 initial no search,derived reference,2/3 fields returned,2,,≥1; field2,1024 JPEG; raw filenames ended in .png
+BBBC018 adaptive v013,derived reference,"1 field, no zoom",1,1,0,"152 s; final lossless PNG only, raw JPEG not in returned result ZIP"
+BBBC006 v014,proxy only,same field ×9 Z planes,1,1,0,"review_required, diagnostic decode only; no crops"
+BBBC006 v015,proxy only,"same field, XY projection",1,1,0,"multi-image, 140 s, no crops"

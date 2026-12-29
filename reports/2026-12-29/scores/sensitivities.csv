@@ -1,0 +1,23 @@
+﻿study,field,method,scope,reference_type,status,source,n_ref,n_pred,TP,FP,FN,F1_50_pct,Dice_pct,mean_matched_IoU_per_ref,fg_area_ratio,condition_id,F1_75_pct,F1_90_pct,fg_IoU_pct
+02_NB_initial,03998,Antigravity image t15,full field,outline_derived_provisional,ok,BBBC018_Antigravity_scoring.zip,88,79,68,11,20,81.437125748503,88.54940413780882,0.6234218301242032,,,,,
+02_NB_initial,03998,Antigravity image t40,full field,outline_derived_provisional,ok,BBBC018_Antigravity_scoring.zip,88,77,64,13,24,77.57575757575758,88.54940413780882,0.6050871304710362,,,,,
+02_NB_initial,15964,Antigravity image t15,full field,outline_derived_provisional,ok,BBBC018_Antigravity_scoring.zip,181,181,112,69,69,61.87845303867403,85.52686327187922,0.5359244200916801,,,,,
+02_NB_initial,15964,Antigravity image t40,full field,outline_derived_provisional,ok,BBBC018_Antigravity_scoring.zip,181,173,101,72,80,57.06214689265536,85.52686327187922,0.4935670967232879,,,,,
+03_biocontext_wrong_scale,03998,biocontext t15,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,88,82,53,29,35,62.35294117647059,76.70675300647548,0.5078223230004061,1.5020059251944204,,,,
+03_biocontext_wrong_scale,03998,biocontext t40,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,88,78,47,31,41,56.62650602409639,76.70675300647548,0.4712956722795912,1.5020059251944204,,,,
+03_biocontext_wrong_scale,09340,biocontext t15,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,133,134,77,57,56,57.67790262172284,73.85605628268578,0.47927542572208365,1.2471723499978977,,,,
+03_biocontext_wrong_scale,09340,biocontext t40,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,133,131,75,56,58,56.81818181818182,73.85605628268578,0.4693732394527963,1.2471723499978977,,,,
+03_biocontext_wrong_scale,15964,biocontext t15,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,181,174,111,63,70,62.53521126760564,85.50409423191176,0.5148957276798622,1.2182303663721479,,,,
+03_biocontext_wrong_scale,15964,biocontext t40,full field,outline_derived_provisional,ok,BBBC018_biocontext_scoring.zip,181,167,105,62,76,60.3448275862069,85.50409423191176,0.49377918605624227,1.2182303663721479,,,,
+04_biocontext_relative,03998,biocontext relative t15,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,88,87,70,17,18,80.0,83.61634267590827,0.6737900060829056,0.7319775336378225,,,,
+04_biocontext_relative,03998,biocontext relative t40,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,88,87,70,17,18,80.0,83.61634267590827,0.6739974031381509,0.7319775336378225,,,,
+04_biocontext_relative,09340,biocontext relative t15,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,133,146,81,65,52,58.06451612903226,71.65956429965351,0.5213993515703249,1.1115082201572553,,,,
+04_biocontext_relative,09340,biocontext relative t40,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,133,143,78,65,55,56.52173913043478,71.65956429965351,0.5130167829069807,1.1115082201572553,,,,
+04_biocontext_relative,15964,biocontext relative t15,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,181,182,115,67,66,63.36088154269972,84.27656691251771,0.5375656931049075,1.2156748146365501,,,,
+04_biocontext_relative,15964,biocontext relative t40,full field,outline_derived_provisional,ok,BBBC018_noscale_scoring.zip,181,166,97,69,84,55.907780979827095,84.27656691251771,0.4747766045988296,1.2156748146365501,,,,
+12_DNA_vs_actin_posthoc,00736,DNA,full field,outline_derived_provisional,ok,posthoc thresholds; original reference,,,,,,,,,,R01,70.65868263473054,28.74251497005988,
+12_ID16_sensitivity,00736,DNA,full field,outline_derived_provisional,ok,posthoc: reference ID16 → background; remaining unadjudicated,87,79,74,5,13,89.1566265060241,91.13618362384584,,0.8557963119051045,R01,,,83.71577137158731
+12_DNA_vs_actin_posthoc,16819,DNA+actin,full field,outline_derived_provisional,ok,posthoc thresholds; original reference,,,,,,,,,,R02,61.05263157894737,33.68421052631579,
+12_DNA_vs_actin_posthoc,00736,DNA+actin,full field,outline_derived_provisional,ok,posthoc thresholds; original reference,,,,,,,,,,R03,73.61963190184049,61.34969325153374,
+12_ID16_sensitivity,00736,DNA+actin,full field,outline_derived_provisional,ok,posthoc: reference ID16 → background; remaining unadjudicated,87,75,66,9,21,81.48148148148148,98.77545142692567,,0.9986328968196863,R03,,,97.580530433899
+12_DNA_vs_actin_posthoc,16819,DNA,full field,outline_derived_provisional,ok,posthoc thresholds; original reference,,,,,,,,,,R04,35.18518518518518,5.555555555555555,

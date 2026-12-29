@@ -1,0 +1,172 @@
+[
+  {
+    "case": "field_A",
+    "time_index": 24,
+    "z_zero_based": 67,
+    "XYZ": [
+      205,
+      285,
+      134
+    ],
+    "native_plane_YX": [
+      285,
+      205
+    ],
+    "padding_LTRB": [
+      40,
+      0,
+      40,
+      0
+    ],
+    "n_instances": 13,
+    "reference_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "reference_disconnected_4conn": [
+      8
+    ],
+    "raw_3d": "membt024.nii",
+    "ref_3d": "membt024sr.nii",
+    "target_png_sha256": "63e85cafc7d99c14cc83ae02f2aae10a97293e8cee541f4d683748d914466a27",
+    "context_png_sha256": "c3340e1cdec2402948477c7d7e7bb7123fb38594018b8727aac30aa005b71ed4",
+    "label_tif_sha256": "6941888ea11aa2e42543e96ba92d081aab059762f5f7877cdc715dd3c8607b5c"
+  },
+  {
+    "case": "field_B",
+    "time_index": 44,
+    "z_zero_based": 67,
+    "XYZ": [
+      205,
+      285,
+      134
+    ],
+    "native_plane_YX": [
+      285,
+      205
+    ],
+    "padding_LTRB": [
+      40,
+      0,
+      40,
+      0
+    ],
+    "n_instances": 24,
+    "reference_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "reference_disconnected_4conn": [
+      17,
+      23
+    ],
+    "raw_3d": "membt044.nii",
+    "ref_3d": "membt044sr.nii",
+    "target_png_sha256": "6c5348228bc07d2361829ba5e2a12fc764c5c60b76adf44d6c1ce4de2c34b834",
+    "context_png_sha256": "79f2f583e0323c0bef2373254644c0440aa9a02f4e6969825ba4eb1e8763a503",
+    "label_tif_sha256": "335c7152c0ba0f177a3c32416dbe9905c0139790171b669f1979efe1057c0efe"
+  },
+  {
+    "case": "field_C",
+    "time_index": 74,
+    "z_zero_based": 67,
+    "XYZ": [
+      205,
+      285,
+      134
+    ],
+    "native_plane_YX": [
+      285,
+      205
+    ],
+    "padding_LTRB": [
+      40,
+      0,
+      40,
+      0
+    ],
+    "n_instances": 39,
+    "reference_ids": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      23,
+      25,
+      26,
+      28,
+      29,
+      37,
+      39,
+      40,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      51,
+      52,
+      69,
+      70,
+      71,
+      72,
+      75,
+      77,
+      78,
+      79,
+      82,
+      86
+    ],
+    "reference_disconnected_4conn": [
+      86
+    ],
+    "raw_3d": "membt074.nii",
+    "ref_3d": "membt074sr.nii",
+    "target_png_sha256": "c299fb4afb583ef24402f6a461796e5d3408c1506327e552bb2f158bc7e17022",
+    "context_png_sha256": "ce626eb7417cc045c03fe0c0dfc04147e076d96f71675a146320d08f6dc56d82",
+    "label_tif_sha256": "12e8d08ead0467d9a94642763f0c0129c5c62f4c30ff30c9943093a2a8f29e5d"
+  }
+]

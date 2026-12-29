@@ -1,0 +1,50 @@
+{
+  "run01": {
+    "source": "NB3_results_notebook_v017_field1_run01.zip",
+    "input_sha256": "b8bee5337461248f08700bf3e80bf5d5467926e6038031419f0fc98ece1de137",
+    "prompt_sha256": "e4d027e77cf1712c28b467676a07c273616fbb6612a92cc5db156daf5cffa88c",
+    "mask_png_sha256": "e84357e746ff8302d0f91f529c50f0f6e48ecb6252e4eb5d1fc001a5e40ce921",
+    "total_generate_image_calls": 2,
+    "successful_generations": 1,
+    "failed_attempts": 1,
+    "zoom_crop_calls": 0
+  },
+  "run01b": {
+    "source": "NB3_results_notebook_v017_field1_run01b.zip",
+    "input_sha256": "b8bee5337461248f08700bf3e80bf5d5467926e6038031419f0fc98ece1de137",
+    "prompt_sha256": "a761e5683d8450176a773692acd59300bb426c9153d491ed731eb83e5f9e770c",
+    "mask_png_sha256": "401bee01a45e370db777e2091cf47236ceb328ffe5054d618c2ed3dce83302fa",
+    "total_generate_image_calls": 2,
+    "successful_generations": 1,
+    "failed_attempts": 1,
+    "zoom_crop_calls": 0
+  },
+  "run02": {
+    "source": "NB3_results_notebook_v017_field1_run02.zip",
+    "input_sha256": "b8bee5337461248f08700bf3e80bf5d5467926e6038031419f0fc98ece1de137",
+    "prompt_sha256": "d5ab07bbc5db59e09cfaee1d7271d489ee95f9a2302b710c4ab38cf65bb9680f",
+    "mask_png_sha256": "77fd8a04d7d1754a88319485b3f9a7a00f4c39bbd2b65673a8394feb3077f124",
+    "total_generate_image_calls": 1,
+    "successful_generations": 1,
+    "failed_attempts": 0,
+    "zoom_crop_calls": 0
+  },
+  "A": {
+    "source": "result_A.zip",
+    "input_sha256": "b8bee5337461248f08700bf3e80bf5d5467926e6038031419f0fc98ece1de137",
+    "raw_jpeg_sha256": "1640fc828f89c8886a2b6d4808285a669eec42aada6f14b8c5a7c0b531e88c8b",
+    "prompt_sha256": "1f5f41ab95b165b3a54e84719d66295fd1d62dcb842c36512e19a5385c4f0ded",
+    "search_calls": 3,
+    "generation_calls": 1,
+    "generator_model_id": null
+  },
+  "B": {
+    "source": "result_B.zip",
+    "input_sha256": "858fa86d0d6938b914eb0b112a293f90b0d0948a7a06aa8f7f7a8c53984e3a6b",
+    "raw_jpeg_sha256": "14c9a98d02e692589d537db42e175f92af777bc025d68596caa8c7ca78a879fd",
+    "prompt_sha256": "620ee779972ec4166beed277f14eba43e36e91b3581864cc63a88d5faef48be3",
+    "search_calls": 3,
+    "generation_calls": 1,
+    "generator_model_id": null
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "cases": {
+    "R01": {
+      "field": "00736",
+      "condition": "DNA",
+      "input_sha256": "4e1219c494bd5f4c357a60cfdb07960ed880b1300164a95c56bbc5d1ff3735b1"
+    },
+    "R03": {
+      "field": "00736",
+      "condition": "DNA+actin",
+      "input_sha256": "496d6e3643ce4ec9d18515d0a48286af0aba14566150d3aebde52e75d6a68a34"
+    },
+    "R04": {
+      "field": "16819",
+      "condition": "DNA",
+      "input_sha256": "3c480653af18310e4583d7d5dc07a62f64358d47af073ab6bed554c64269ba25"
+    },
+    "R02": {
+      "field": "16819",
+      "condition": "DNA+actin",
+      "input_sha256": "858fa86d0d6938b914eb0b112a293f90b0d0948a7a06aa8f7f7a8c53984e3a6b"
+    }
+  },
+  "fields": {
+    "00736": {
+      "all_closed_components_ge20_before_edge_ignore": 89,
+      "scored_cells": 88,
+      "native_shape": [
+        512,
+        512
+      ],
+      "valid_pixel_fraction": 0.8513755798339844,
+      "foreground_fraction_valid": 0.45259271539498974,
+      "source_cell_outline_sha256": "64bb537f89b2a5ef6e979e48b2cd3b1db1f92050e01911132283d442c325647c",
+      "source_dna_dib_sha256": "75b39e59e5f8c011780357a61832182e1027b85315d38752edc1931256bea916",
+      "source_actin_dib_sha256": "2a9a3143eb9906ab66835c9bb819a7dca312bdbc6a24395472aad44bf0977288",
+      "dna_contrast_limits_source_units": [
+        172.0,
+        1363.0
+      ],
+      "actin_contrast_limits_source_units": [
+        182.0,
+        896.0
+      ],
+      "DNA_nucleus_vs_background_native_Y_then_flipped": [
+        4.2,
+        1.053
+      ],
+      "actin_inside_vs_outside_native_Y_then_flipped": [
+        1.697,
+        0.936
+      ]
+    },
+    "16819": {
+      "all_closed_components_ge20_before_edge_ignore": 53,
+      "scored_cells": 53,
+      "native_shape": [
+        512,
+        512
+      ],
+      "valid_pixel_fraction": 0.8975372314453125,
+      "foreground_fraction_valid": 0.05115519967358596,
+      "source_cell_outline_sha256": "b719bcacc27e869f53be739e9b7be6a4a3d51d9cf37a11fa80595cd77ac832ba",
+      "source_dna_dib_sha256": "01081bbcf252059d3faef96f82d5c2c607e3090d7149cc8838ee0322491ad552",
+      "source_actin_dib_sha256": "6c0f04ba850ff5f8f115cfb194f710dbc95ff683e49d6d1670ab52863dc0fd65",
+      "dna_contrast_limits_source_units": [
+        177.0,
+        2850.5709999999963
+      ],
+      "actin_contrast_limits_source_units": [
+        176.0,
+        1163.0
+      ],
+      "DNA_nucleus_vs_background_native_Y_then_flipped": [
+        10.126,
+        0.9
+      ],
+      "actin_inside_vs_outside_native_Y_then_flipped": [
+        2.835,
+        0.997
+      ]
+    }
+  },
+  "raw_archive_sha256": {
+    "images.zip": "e2996b78e16de2eff74db649c1fe5335edfd82ded061e7e6afeadf27caa09df1",
+    "outlines.zip": "62209f0a904a545806c884efb8b5459a2cb12fac1080b7a6d45301ad395cc042"
+  }
+}
