@@ -14,6 +14,10 @@ python examples/make_demo.py local-data/shapes
 mkdir runs
 ```
 
+## Before preparation
+
+Inspect available input information and relevant prior experiment context using [input context and repeat runs](references/input-context.md). Carry forward matching decisions, not every assumption. Keep run-specific provenance local and pass only relevant, sanitized guidance via explicit arguments or `--note`. This does not authorize extra model calls.
+
 ## CLI Recipes
 
 ### 1. Single-Channel (Grayscale) XY Image
