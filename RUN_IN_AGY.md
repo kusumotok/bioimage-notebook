@@ -22,11 +22,13 @@ Inspect available input information and relevant prior experiment context using 
 
 ### 1. Single-Channel (Grayscale) XY Image
 
-**Using the cell-outline card to infer cytoplasm** (`--cue` is optional):
+**Using the cell-outline card to draft the entire cell contour, including plausible unstained regions:**
 
 ```sh
-python notebook.py xy runs/run01   --image local-data/shapes/shapes.png   --channel-name DNA   --profile cell-outline@0.1.0   --cue unstained-cytoplasm
+python notebook.py xy runs/run01   --image local-data/shapes/shapes.png   --channel-name "primary signal"   --profile cell-outline@0.1.1
 ```
+
+The default target already includes estimating incomplete or unstained portions of the outer contour. Add `--cue unstained-cytoplasm` only when its specific criteria apply.
 
 **Without a card, specifying the target directly (e.g. nuclei only):**
 

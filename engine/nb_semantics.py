@@ -101,7 +101,7 @@ def renderer(m,route=None):
             if m.get('marker_description'):text.append('Additional co-registered channel: '+m['marker_description']+'.')
     if mapping:
         text.append(composite_text(mapping=mapping))
-    text.append('Do not invent unsupported instances or assume physical scale. Keep exact XY alignment. Output only solid distinct instance colors on black; separate touching instances. Use red, orange, yellow, lime, green, teal, cyan or blue. Do not use pink, purple, lavender or near-magenta for instances; no text, overlay or confidence colors.')
+    text.append('Do not invent unsupported instances or assume physical scale. Keep exact XY alignment. Output only solid distinct instance colors on black; separate touching instances. Fill every target instance with exactly one uniform RGB color throughout its interior. Do not reproduce internal textures, brightness variations, or substructures as separate label colors. Use red, orange, yellow, lime, green, teal, cyan or blue. Do not use pink, purple, lavender or near-magenta for instances; no text, overlay or confidence colors.')
     if crop:text.append('Final crop: NO frames, further zoom or other markup.')
     else:text.append('Return a complete best-effort mask. Only if native XY detail could resolve undersampling, add up to THREE disjoint closed hollow axis-aligned #FF00FF zoom squares inside the real image (and entirely within a single tile). Zero if adequate. Sides about 8–45% of canvas when feasible; stroke about 0.5%. Never request zoom solely because of missing evidence or depth overlap.')
     return '\n'.join(text)+'\n'

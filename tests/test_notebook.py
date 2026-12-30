@@ -17,11 +17,12 @@ class NotebookTest(unittest.TestCase):
     def nb(self,*a,**k):return self.call(ROOT/'notebook.py',*a,**k)
     def generic(self,p):
         txt=p.read_text();self.assertIn(self.note,txt)
+        self.assertIn('Fill every target instance with exactly one uniform RGB color throughout its interior. Do not reproduce internal textures, brightness variations, or substructures as separate label colors.',txt)
         for leak in ('whole-cell','whole cell','nuclear size','cytoplasm','DNA nuclei'):self.assertNotIn(leak,txt)
     def test_index_does_not_dump_cards(self):
         expected=sorted(f'{p.parent.name}@{p.read_text().strip()}' for p in (ROOT/'subskills').glob('*/CURRENT'))
         self.assertCountEqual(self.nb('list','--index').stdout.splitlines(),expected)
-        self.assertIn('cell-outline@0.1.0',expected)
+        self.assertIn('cell-outline@0.1.1',expected)
         self.assertIn('--cue unstained-cytoplasm',self.nb('list').stdout)
     def test_documented_provisional_card_is_discovered_but_not_injected(self):
         import re, shutil
@@ -69,6 +70,22 @@ class NotebookTest(unittest.TestCase):
         b=json.loads((r2/'notebook-task.json').read_text())['body']
         self.assertEqual(b['subskill']['sha256'],hashlib.sha256((ROOT/'subskills/cell-outline/0.1.0.json').read_bytes()).hexdigest())
         self.assertEqual(b['cues'][0]['evidence_sha256'],hashlib.sha256((ROOT/'subskills/cell-outline/evidence.md').read_bytes()).hexdigest())
+    def test_current_whole_cell_target_infers_unstained_regions_without_cue(self):
+        old=self.d/'old-cell';new=self.d/'current-cell';other=self.d/'nuclei-only'
+        self.nb('xy',old,'--image',self.image,'--profile','cell-outline@0.1.0')
+        self.nb('xy',new,'--image',self.image,'--profile','cell-outline')
+        self.nb('xy',other,'--image',self.image,'--target','Outline nuclei only.')
+        card=json.loads((ROOT/'subskills/cell-outline/0.1.1.json').read_text())
+        task=json.loads((new/'notebook-task.json').read_text())['body']
+        prompt=(new/'adaptive/PROMPT_FULL.txt').read_text()
+        self.assertEqual(task['subskill']['version'],'0.1.1')
+        self.assertEqual(task['cues'],[])
+        self.assertIn(card['target'],prompt)
+        self.assertIn('unstained or weakly stained regions',prompt)
+        self.assertNotIn(card['cues'][0]['text'],prompt)
+        self.assertNotIn(card['target'],(old/'adaptive/PROMPT_FULL.txt').read_text())
+        self.assertNotIn(card['target'],(other/'adaptive/PROMPT_FULL.txt').read_text())
+        self.assertNotIn('unstained or weakly stained regions',(other/'adaptive/PROMPT_FULL.txt').read_text())
     def test_generic_three_routes_full_and_selected_crops(self):
         src=self.d/'shape.npy';ar=np.fromfunction(lambda z,y,x:(z*17+y+x)%255,(2,144,192)).astype('uint8')
         np.save(src,ar);im=self.d/'img.png';Image.fromarray(ar[0]).save(im)

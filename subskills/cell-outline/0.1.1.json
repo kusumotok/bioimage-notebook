@@ -1,0 +1,14 @@
+{
+  "id": "cell-outline",
+  "version": "0.1.1",
+  "status": "seed",
+  "target": "Draft one whole-cell instance per plausible cell, representing its entire outer contour rather than only the visibly stained structures. Follow discernible cell boundaries where available. Where boundaries are incomplete, infer their plausible continuation, including unstained or weakly stained regions, from the available morphology and spatial context. Do not invent unsupported cells or extend contours beyond plausible cell boundaries. Treat inferred contours as drafts for human review.",
+  "cues": [{
+    "id": "unstained-cytoplasm",
+    "status": "provisional",
+    "text": "Use relative nuclear size, spacing between neighboring nuclei, and nuclear morphology to infer the extent of each entire cell including its unstained perinuclear cytoplasm.",
+    "applies_when": "Nuclear features are visible; the experiment explicitly seeks whole-cell XY drafts despite absent cytoplasmic staining.",
+    "exclude_when": "Target is the nucleus itself; reliable membrane/cytoplasm signal should take priority; crowded, multinucleate, overlapping or poorly resolved cases cannot be resolved by the heuristic alone.",
+    "evidence": "evidence.md"
+  }]
+}
